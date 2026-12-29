@@ -1,9 +1,9 @@
 const fs = require('fs');
 const path = require('path');
 
-const ABOUT_TEXT = `Hey there! I'm Hamdan, a driven software engineering student, passionate about AI and web development with hands-on experience gained through internships and personal projects. My technical toolkit spans Python, JavaScript, and DevOps, allowing me to tackle complex challenges in backend development, NLP, and ML. I'm eager to leverage my diverse skill set to create innovative technological solutions and make meaningful contributions in the AI and software engineering landscape.
+const ABOUT_TEXT = `Hey there! I'm Hamdan, a driven software engineer, passionate about AI and web development with hands-on experience gained through professional roles, client work and personal projects. My technical toolkit spans Python, TypeScript, and DevOps, allowing me to tackle complex challenges in backend development, NLP, and ML. I'm eager to leverage my diverse skill set to create innovative technological solutions and make meaningful contributions in the AI and software engineering landscape.
 
-Skills I've been working with recently: Python, LangChain, FastAPI, PostgreSQL, Flask, MySQL, React, MongoDB, Node.js, AWS, Express.js`;
+Skills I've been working with recently: Python, TypeScript, LangChain, LangGraph, FastAPI, Django, React, Next.js, SvelteKit, PostgreSQL, Supabase, Docker`;
 
 function readDirRecursive(dir, filePaths = []) {
   if (!fs.existsSync(dir)) {

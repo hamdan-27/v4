@@ -39,7 +39,7 @@ const StyledText = styled.div`
         content: '▹';
         position: absolute;
         left: 0;
-        color: var(--green);
+        color: var(--accent);
         font-size: var(--fz-sm);
         line-height: 12px;
       }
@@ -61,7 +61,7 @@ const StyledPic = styled.div`
     position: relative;
     width: 100%;
     border-radius: var(--border-radius);
-    background-color: var(--green);
+    background-color: var(--purple);
 
     &:hover,
     &:focus {
@@ -100,21 +100,46 @@ const StyledPic = styled.div`
     &:before {
       top: 0;
       left: 0;
-      background-color: var(--navy);
+      background-color: var(--bg);
       mix-blend-mode: screen;
     }
 
     &:after {
-      border: 2px solid var(--green);
+      border: 2px solid var(--purple);
       top: 14px;
       left: 14px;
       z-index: -1;
+    }
+  }
+
+  .tooltip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    padding: 8px 12px;
+    border: 1px solid var(--accent);
+    border-radius: var(--border-radius);
+    background-color: var(--bg-light);
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: var(--fz-xs);
+    line-height: 1;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+
+    &.visible {
+      opacity: 1;
     }
   }
 `;
 
 const About = () => {
   const revealContainer = useRef(null);
+  const picRef = useRef(null);
+  const tooltipRef = useRef(null);
   const prefersReducedMotion = usePrefersReducedMotion();
 
   useEffect(() => {
@@ -125,18 +150,33 @@ const About = () => {
     sr.reveal(revealContainer.current, srConfig());
   }, []);
 
+  // Moves the tooltip directly rather than through state, to avoid a render per mouse move
+  const showTooltip = e => {
+    if (e.pointerType === 'touch') {
+      return;
+    }
+    const { left, top } = picRef.current.getBoundingClientRect();
+    const x = e.clientX - left + 16;
+    const y = e.clientY - top + 16;
+    tooltipRef.current.style.transform = `translate(${x}px, ${y}px)`;
+    tooltipRef.current.classList.add('visible');
+  };
+
+  const hideTooltip = () => tooltipRef.current.classList.remove('visible');
+
   const skills = [
     'Python',
+    'TypeScript',
     'LangChain',
+    'LangGraph',
     'FastAPI',
-    'PostgreSQL',
-    'Flask',
-    'MySQL',
+    'Django',
     'React',
-    'MongoDB',
-    'Node.js',
-    'AWS',
-    'Express.js',
+    'Next.js',
+    'SvelteKit',
+    'PostgreSQL',
+    'Supabase',
+    'Docker',
   ];
 
   return (
@@ -147,13 +187,13 @@ const About = () => {
         <StyledText>
           <div>
             <p>
-              Hey there! I&apos;m Hamdan, a driven software engineering student, passionate about AI
-              and web development with hands-on experience gained through internships and personal
-              projects.
+              Hey there! I&apos;m Hamdan, a driven software engineer, passionate about AI and web
+              development with hands-on experience gained through professional roles, client work
+              and personal projects.
             </p>
 
             <p>
-              My technical toolkit spans Python, JavaScript, and DevOps, allowing me to tackle
+              My technical toolkit spans Python, TypeScript, and DevOps, allowing me to tackle
               complex challenges in backend development, NLP, and ML. I&apos;m eager to leverage my
               diverse skill set to create innovative technological solutions and make meaningful
               contributions in the AI and software engineering landscape.
@@ -176,8 +216,8 @@ const About = () => {
           </ul>
         </StyledText>
 
-        <StyledPic>
-          <div className="wrapper">
+        <StyledPic ref={picRef}>
+          <div className="wrapper" onPointerMove={showTooltip} onPointerLeave={hideTooltip}>
             <StaticImage
               className="img"
               src="../../images/me.jpg"
@@ -186,6 +226,9 @@ const About = () => {
               formats={['AUTO', 'WEBP', 'AVIF']}
               alt="Headshot"
             />
+          </div>
+          <div className="tooltip" ref={tooltipRef} aria-hidden="true">
+            That&apos;s me!
           </div>
         </StyledPic>
       </div>

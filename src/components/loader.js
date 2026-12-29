@@ -14,12 +14,13 @@ const StyledLoader = styled.div`
   right: 0;
   width: 100%;
   height: 100%;
-  background-color: var(--dark-navy);
+  background-color: var(--bg-dark);
   z-index: 99;
 
   .logo-wrapper {
     width: max-content;
     max-width: 100px;
+    color: var(--purple);
     transition: var(--transition);
     opacity: ${props => (props.isMounted ? 1 : 0)};
     svg {
@@ -46,7 +47,7 @@ const Loader = ({ finishLoading }) => {
 
     loader
       .add({
-        targets: '#logo path',
+        targets: '#logo .hex',
         delay: 300,
         duration: 1500,
         easing: 'easeInOutQuart',

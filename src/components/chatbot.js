@@ -36,26 +36,26 @@ const StyledToggleButton = styled.button`
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background-color: var(--green);
+  background-color: var(--purple);
   border: none;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 20px rgba(100, 255, 218, 0.3);
+  box-shadow: 0 4px 20px rgba(152, 71, 255, 0.3);
   transition: var(--transition);
   flex-shrink: 0;
 
   &:hover {
-    background-color: var(--green);
+    background-color: var(--purple);
     transform: scale(1.08);
-    box-shadow: 0 6px 24px rgba(100, 255, 218, 0.45);
+    box-shadow: 0 6px 24px rgba(152, 71, 255, 0.45);
   }
 
   svg {
     width: 22px;
     height: 22px;
-    color: var(--navy);
+    color: var(--white);
     transition: var(--transition);
   }
 `;
@@ -63,10 +63,10 @@ const StyledToggleButton = styled.button`
 const StyledChatWindow = styled.div`
   width: 360px;
   height: 500px;
-  background-color: var(--light-navy);
-  border: 1px solid var(--lightest-navy);
+  background-color: var(--bg-light);
+  border: 1px solid var(--bg-lightest);
   border-radius: 12px;
-  box-shadow: 0 20px 60px -15px var(--navy-shadow);
+  box-shadow: 0 20px 60px -15px var(--bg-shadow);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -103,8 +103,8 @@ const StyledChatWindow = styled.div`
 
 const StyledHeader = styled.div`
   padding: 14px 16px;
-  background-color: var(--navy);
-  border-bottom: 1px solid var(--lightest-navy);
+  background-color: var(--bg);
+  border-bottom: 1px solid var(--bg-lightest);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -120,7 +120,7 @@ const StyledHeader = styled.div`
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background-color: var(--green);
+    background-color: var(--accent);
     flex-shrink: 0;
   }
 
@@ -154,7 +154,7 @@ const StyledCloseButton = styled.button`
 
   &:hover {
     color: var(--lightest-slate);
-    background-color: var(--lightest-navy);
+    background-color: var(--bg-lightest);
   }
 
   svg {
@@ -179,7 +179,7 @@ const StyledMessageList = styled.div`
     background: transparent;
   }
   &::-webkit-scrollbar-thumb {
-    background: var(--lightest-navy);
+    background: var(--bg-lightest);
     border-radius: 2px;
   }
 `;
@@ -201,13 +201,13 @@ const StyledMessage = styled.div`
     ${({ $role }) =>
     $role === 'user'
       ? css`
-            background-color: var(--green-tint);
-            border: 1px solid var(--green);
+            background-color: var(--purple-tint);
+            border: 1px solid var(--purple);
             color: var(--lightest-slate);
             border-bottom-right-radius: 3px;
           `
       : css`
-            background-color: var(--lightest-navy);
+            background-color: var(--bg-lightest);
             color: var(--light-slate);
             border-bottom-left-radius: 3px;
           `}
@@ -218,7 +218,7 @@ const StyledCursor = styled.span`
   display: inline-block;
   width: 2px;
   height: 1em;
-  background-color: var(--green);
+  background-color: var(--accent);
   margin-left: 2px;
   vertical-align: text-bottom;
   animation: ${blink} 0.8s step-end infinite;
@@ -238,7 +238,7 @@ const StyledWelcome = styled.div`
   .icon {
     width: 40px;
     height: 40px;
-    color: var(--green);
+    color: var(--accent);
     opacity: 0.7;
   }
 
@@ -257,17 +257,17 @@ const StyledWelcome = styled.div`
 
 const StyledInputArea = styled.form`
   padding: 12px;
-  border-top: 1px solid var(--lightest-navy);
+  border-top: 1px solid var(--bg-lightest);
   display: flex;
   gap: 8px;
   flex-shrink: 0;
-  background-color: var(--navy);
+  background-color: var(--bg);
 `;
 
 const StyledTextarea = styled.textarea`
   flex: 1;
-  background-color: var(--light-navy);
-  border: 1px solid var(--lightest-navy);
+  background-color: var(--bg-light);
+  border: 1px solid var(--bg-lightest);
   border-radius: var(--border-radius);
   color: var(--lightest-slate);
   font-family: var(--font-sans);
@@ -284,7 +284,7 @@ const StyledTextarea = styled.textarea`
   }
 
   &:focus {
-    border-color: var(--green);
+    border-color: var(--accent);
   }
 
   &:disabled {
@@ -294,7 +294,7 @@ const StyledTextarea = styled.textarea`
 `;
 
 const StyledSendButton = styled.button`
-  background-color: var(--green);
+  background-color: var(--purple);
   border: none;
   border-radius: var(--border-radius);
   width: 36px;
@@ -309,7 +309,7 @@ const StyledSendButton = styled.button`
 
   &:hover:not(:disabled) {
     transform: scale(1.07);
-    box-shadow: 0 0 12px rgba(100, 255, 218, 0.4);
+    box-shadow: 0 0 12px rgba(152, 71, 255, 0.4);
   }
 
   &:disabled {
@@ -320,7 +320,7 @@ const StyledSendButton = styled.button`
   svg {
     width: 16px;
     height: 16px;
-    color: var(--navy);
+    color: var(--white);
   }
 `;
 

@@ -2,18 +2,19 @@ import { css } from 'styled-components';
 
 const variables = css`
   :root {
-    --dark-navy: #020c1b;
-    --navy: #0a192f;
-    --light-navy: #112240;
-    --lightest-navy: #233554;
-    --navy-shadow: rgba(2, 12, 27, 0.7);
-    --dark-slate: #495670;
-    --slate: #8892b0;
-    --light-slate: #a8b2d1;
-    --lightest-slate: #ccd6f6;
-    --white: #e6f1ff;
-    --green: #64ffda;
-    --green-tint: rgba(100, 255, 218, 0.1);
+    --bg-dark: #10071f;
+    --bg: #180c2e;
+    --bg-light: #241440;
+    --bg-lightest: #3a2461;
+    --bg-shadow: rgba(16, 7, 31, 0.7);
+    --dark-slate: #64557d;
+    --slate: #a296ba;
+    --light-slate: #bfb4d6;
+    --lightest-slate: #e0d6f7;
+    --white: #f4eeff;
+    --accent: #ffd166;
+    --purple: #9847ff;
+    --purple-tint: rgba(152, 71, 255, 0.15);
     --pink: #f57dff;
     --blue: #57cbff;
     --dark-purple: #1a0b2e;

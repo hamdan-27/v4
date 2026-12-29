@@ -17,7 +17,7 @@ const StyledHeader = styled.header`
   padding: 0px 50px;
   width: 100%;
   height: var(--nav-height);
-  background-color: rgba(10, 25, 47, 0.85);
+  background-color: rgba(24, 12, 46, 0.85);
   filter: none !important;
   pointer-events: auto !important;
   user-select: auto !important;
@@ -38,8 +38,8 @@ const StyledHeader = styled.header`
       css`
         height: var(--nav-scroll-height);
         transform: translateY(0px);
-        background-color: rgba(10, 25, 47, 0.85);
-        box-shadow: 0 10px 30px -10px var(--navy-shadow);
+        background-color: rgba(24, 12, 46, 0.85);
+        box-shadow: 0 10px 30px -10px var(--bg-shadow);
       `};
 
     ${props =>
@@ -48,7 +48,7 @@ const StyledHeader = styled.header`
       css`
         height: var(--nav-scroll-height);
         transform: translateY(calc(var(--nav-scroll-height) * -1));
-        box-shadow: 0 10px 30px -10px var(--navy-shadow);
+        box-shadow: 0 10px 30px -10px var(--bg-shadow);
       `};
   }
 `;
@@ -66,9 +66,9 @@ const StyledNav = styled.nav`
     ${({ theme }) => theme.mixins.flexCenter};
 
     a {
-      color: var(--green);
+      color: var(--purple);
       width: 42px;
-      height: 42px;
+      height: 48px;
       position: relative;
       z-index: 1;
 
@@ -77,6 +77,13 @@ const StyledNav = styled.nav`
         top: 0;
         left: 0;
         z-index: -1;
+        width: 100%;
+        color: var(--accent);
+
+        svg {
+          display: block;
+        }
+
         @media (prefers-reduced-motion: no-preference) {
           transition: var(--transition);
         }
@@ -86,13 +93,14 @@ const StyledNav = styled.nav`
         position: relative;
         z-index: 1;
         svg {
+          display: block;
           fill: none;
           user-select: none;
           @media (prefers-reduced-motion: no-preference) {
             transition: var(--transition);
           }
           polygon {
-            fill: var(--navy);
+            fill: var(--bg);
           }
         }
       }
@@ -135,7 +143,7 @@ const StyledLinks = styled.div`
         &:before {
           content: '0' counter(item) '.';
           margin-right: 5px;
-          color: var(--green);
+          color: var(--accent);
           font-size: var(--fz-xxs);
           text-align: right;
         }

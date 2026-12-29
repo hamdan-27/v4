@@ -1,9 +1,9 @@
 ---
-date: '2017-04-01'
+date: '2022-05-01'
 title: 'Associate'
 company: 'IonCure'
 location: 'India (Remote)'
-range: 'May - December 2022'
+range: 'May 2022 - December 2022'
 url: 'https://ioncurerx.com/'
 ---
 

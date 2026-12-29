@@ -6,14 +6,14 @@
 - **Location:** Sharjah, UAE
 - **Email:** hamdan102703@gmail.com
 - **Phone:** +971 50 414 2166
-- **LinkedIn:** https://www.linkedin.com/in/hamdan-27
-- **GitHub:** https://github.com/hamdan27
+- **LinkedIn:** https://www.linkedin.com/in/hamdan27
+- **GitHub:** https://github.com/hamdan-27
 - **Portfolio:** https://hamdan.app
 
 ## Education
 
 - **Degree:** Bachelor of Engineering in Software Engineering
-- **University:** University of Bolton - RAK
+- **University:** University of Greater Manchester (formerly University of Bolton) - RAK
 - **Year:** 2021 – 2024
 - **GPA / Honours:** First Class Honours (95%)
 - **Relevant Coursework:** Machine Learning, Data Structures and Algorithms, Database Management Systems, Operating Systems, UI/UX, Computer Networks, Software Development Life Cycle, Security Fundamentals
@@ -26,17 +26,18 @@
 
 ## Technical Skills
 
-- **Languages:** Python, JavaScript, HTML, CSS, PHP
-- **Frameworks:** FastAPI, Flask, Django, Streamlit, Node.js, Express.js, React, Next.js, Tailwind CSS
-- **Databases:** PostgreSQL, MySQL, MongoDB, Qdrant
-- **AI/ML:** LangChain, LangGraph, Anthropic, DeepSeek, OpenAI, TensorFlow, Scikit-learn, Keras
-- **Technology:** Linux, Git/GitHub, Docker, AWS, Figma, MS Excel, JIRA
+- **Languages:** Python, JavaScript, TypeScript, HTML, CSS, PHP
+- **Frameworks:** FastAPI, Flask, Django, Streamlit, Node.js, Express.js, React, Next.js, SvelteKit, Tailwind CSS
+- **Databases:** PostgreSQL, MySQL, MongoDB, Qdrant, Supabase
+- **AI/ML:** All major AI providers, LangChain, LangGraph, TensorFlow, Scikit-learn, Keras
+- **Technology:** VAPI, n8n, Linux, Git/GitHub, Docker, AWS, Figma
 
 ## Projects
 
-- **NeoAthena** (Raen AI) — Document retrieval platform & SDK; FastAPI, AWS RDS, LangChain
+- **Milo** (Raen AI, client project) — Task and project management app; SvelteKit, PostgreSQL, Docker, Hetzner
 - **MyChatFolio** — Portfolio-interview chatbot; Next.js, LangChain, OpenAI — 🏆 1st place, Youth AI Hackathon 2024
-- **Persona-Adaptive AI Chatbot** — Full-stack AI chatbot platform; Flask, SQLite, SQLAlchemy, LangChain
+- **Maham Jewellery** — Jewellery e-commerce storefront and admin panel; Next.js, TypeScript, Supabase, Tailwind CSS — https://maham-ecommerce.vercel.app/
+- **PersonaChat.AI** — Full-stack AI chatbot platform with custom personas; Flask, SQLite, SQLAlchemy, LangChain
 
 ## Certifications & Courses
 

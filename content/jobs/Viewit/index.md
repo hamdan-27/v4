@@ -3,7 +3,7 @@ date: '2023-04-01'
 title: 'Python & AI Developer'
 company: 'Viewit'
 location: 'Dubai, UAE'
-range: 'April 2023 - Present'
+range: 'April 2023 - April 2024'
 url: 'https://viewitdubai.com/'
 ---
 
@@ -11,4 +11,4 @@ url: 'https://viewitdubai.com/'
 - Developed and deployed AI-powered description and video caption generators for Property Tour videos on Viewit Platform
 - Optimized application performance by implementing efficient API endpoints using Flask and FastAPI
 - Architected and implemented Python scripts to automate data renewal directly from Dubai Land Department to an SQL database
-- Contributed extensively to Viewit's Recommendation Engine and Property Valuator, conducting code reviews and mangaging DevOps tasks
+- Contributed extensively to Viewit's Recommendation Engine and Property Valuator, conducting code reviews and managing DevOps tasks

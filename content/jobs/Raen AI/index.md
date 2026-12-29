@@ -7,7 +7,10 @@ range: 'May 2024 - Present'
 url: 'https://raen.ai/'
 ---
 
-- Leveraged OpenAI and Langchain to build complex AI agents and products for various use cases
-- Architected and deployed in-house auth systems and scalable backend APIs using FastAPI, handling 1000+ concurrent requests
-- Leveraged CI/CD pipelines and automated deployment to AWS EC2 with SSL certification
+- Leveraged OpenAI, LangChain and LangGraph to build complex AI agents and products for various use cases
+- Spearheaded development of voice assistants for order placement, logging inquiries and scheduling meetings using VAPI and Make.com
+- Built internal n8n workflows to orchestrate AI agents and voice agents
+- Architected and deployed scalable backend APIs using Django and FastAPI, handling 1000+ concurrent requests
+- Developed responsive frontend interfaces using React, integrating seamless API communication and real-time data visualization
+- Leveraged CI/CD pipelines and automated deployment via Docker to AWS EC2 with SSL certification
 - Collaborated with cross-functional teams to deliver major AI product features within tight deadlines

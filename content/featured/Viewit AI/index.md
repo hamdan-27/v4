@@ -11,6 +11,6 @@ tech:
   - RAG
 ---
 
-A virtual real estate agent with a knowledge base of upto **8 years** of real estate transactional and rental data from _Dubai Land Department_.
+A virtual real estate agent with a knowledge base of upto **8 years** of real estate transactional and rental data from _Dubai Land Department_, built at [Viewit](https://viewit.ae/).
 
 Integrated with **Google Places API**, this assistant + data analyst can answer questions about real estate, nearby amenities, property prices, rental rates, and more, making it an invaluable tool for anyone looking to buy or rent a property in the UAE.
